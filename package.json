@@ -16,6 +16,6 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "node-gyp": "^5.0.0"
+    "node-gyp": "^12.1.0"
   }
 }
